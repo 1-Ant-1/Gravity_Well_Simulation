@@ -1,2 +1,2 @@
 # Speed-is-life
-Pilot a futuristic space jet, dodge obstacles, and outrun a space creature and reach a planet Serra.
+Gravitational distortion, spacetime grid simulation sandbox. Pilot a jet, increase its mass and add planets and adjust their mass to see the affect it has on spacetime and how it creates gravity wells.
