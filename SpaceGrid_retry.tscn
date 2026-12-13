@@ -45,6 +45,9 @@ shape = SubResource("SphereShape3D_qaqkl")
 mesh = SubResource("SphereMesh_7pmto")
 
 [node name="JET" parent="." unique_id=2143979387 instance=ExtResource("3_r01ev")]
-mass = 200.0
-acceleration = 500.0
-braking = 20000.0
+mass = 220.0
+acceleration = 550.0
+braking = 22000.0
+normal_max_speed = 33000.0
+warp_max_speed = 110000.0
+warp_acceleration = 330000.0
