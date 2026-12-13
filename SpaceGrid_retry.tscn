@@ -3,6 +3,7 @@
 [ext_resource type="Shader" uid="uid://dtpj4pdskh7uo" path="res://gravity_grid.gdshader" id="1_kmvum"]
 [ext_resource type="Script" uid="uid://cfus5iphtwabt" path="res://space_time_grid.gd" id="2_r01ev"]
 [ext_resource type="PackedScene" uid="uid://c5inevv7wgpdr" path="res://JET.tscn" id="3_r01ev"]
+[ext_resource type="Script" uid="uid://dhk1h1ilfkk6e" path="res://game_ui.gd" id="4_6jp6s"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_qaqkl"]
 render_priority = 0
@@ -51,3 +52,106 @@ braking = 22000.0
 normal_max_speed = 33000.0
 warp_max_speed = 110000.0
 warp_acceleration = 330000.0
+
+[node name="GameUI" type="CanvasLayer" parent="." unique_id=51962853]
+script = ExtResource("4_6jp6s")
+jet_path = NodePath("../JET")
+
+[node name="FlightHUD" type="PanelContainer" parent="GameUI" unique_id=1763191048]
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 60.0
+offset_bottom = 60.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="GameUI/FlightHUD" unique_id=150665948]
+layout_mode = 2
+
+[node name="SpeedLabel" type="Label" parent="GameUI/FlightHUD/VBoxContainer" unique_id=1074244534]
+layout_mode = 2
+
+[node name="AttitudeLabel" type="Label" parent="GameUI/FlightHUD/VBoxContainer" unique_id=993428146]
+layout_mode = 2
+
+[node name="HorizonBar" type="ProgressBar" parent="GameUI/FlightHUD/VBoxContainer" unique_id=433957456]
+layout_mode = 2
+min_value = -90.0
+max_value = 90.0
+show_percentage = false
+
+[node name="AltitudeLabel" type="Label" parent="GameUI/FlightHUD/VBoxContainer" unique_id=582902000]
+layout_mode = 2
+
+[node name="StopSimButton" type="Button" parent="GameUI/FlightHUD/VBoxContainer" unique_id=1078724150]
+layout_mode = 2
+text = "STOP SIMULATION"
+
+[node name="SandBoxPanel" type="PanelContainer" parent="GameUI" unique_id=1700656202]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="GameUI/SandBoxPanel" unique_id=271257173]
+layout_mode = 2
+
+[node name="JetHeader" type="Label" parent="GameUI/SandBoxPanel/VBoxContainer" unique_id=551044644]
+layout_mode = 2
+text = "JET SETTINGS"
+
+[node name="JetMassLabel" type="Label" parent="GameUI/SandBoxPanel/VBoxContainer" unique_id=551783218]
+layout_mode = 2
+
+[node name="JetMassSlider" type="HSlider" parent="GameUI/SandBoxPanel/VBoxContainer" unique_id=1890143307]
+layout_mode = 2
+min_value = 10.0
+max_value = 500.0
+step = 5.0
+value = 40.0
+
+[node name="JetAccelLabel" type="Label" parent="GameUI/SandBoxPanel/VBoxContainer" unique_id=1270745251]
+layout_mode = 2
+
+[node name="JetAccelSlider" type="HSlider" parent="GameUI/SandBoxPanel/VBoxContainer" unique_id=849092925]
+layout_mode = 2
+min_value = 10.0
+max_value = 300.0
+step = 5.0
+value = 80.0
+
+[node name="PlanetHeader" type="Label" parent="GameUI/SandBoxPanel/VBoxContainer" unique_id=1784585204]
+layout_mode = 2
+text = "PLANET SETTINGS"
+
+[node name="SizeLabel" type="Label" parent="GameUI/SandBoxPanel/VBoxContainer" unique_id=1373868996]
+layout_mode = 2
+
+[node name="SizeSlider" type="HSlider" parent="GameUI/SandBoxPanel/VBoxContainer" unique_id=827490424]
+layout_mode = 2
+min_value = 2.0
+max_value = 30.0
+step = 0.5
+value = 6.0
+
+[node name="MassLabel" type="Label" parent="GameUI/SandBoxPanel/VBoxContainer" unique_id=909315082]
+layout_mode = 2
+
+[node name="MassSlider" type="HSlider" parent="GameUI/SandBoxPanel/VBoxContainer" unique_id=2099690884]
+layout_mode = 2
+min_value = 100.0
+max_value = 15000.0
+step = 100.0
+value = 2500.0
+
+[node name="TrimeshToggle" type="CheckButton" parent="GameUI/SandBoxPanel/VBoxContainer" unique_id=1500119105]
+layout_mode = 2
+text = "Use Trimesh Collision"
+
+[node name="SpawnButton" type="Button" parent="GameUI/SandBoxPanel/VBoxContainer" unique_id=702300184]
+layout_mode = 2
+text = "Add Planet"
+
+[node name="ClearButton" type="Button" parent="GameUI/SandBoxPanel/VBoxContainer" unique_id=1123551182]
+layout_mode = 2
+text = "Clear Planets"
+
+[node name="PlayButton" type="Button" parent="GameUI/SandBoxPanel/VBoxContainer" unique_id=151696152]
+layout_mode = 2
+text = "START SIMULATION"
