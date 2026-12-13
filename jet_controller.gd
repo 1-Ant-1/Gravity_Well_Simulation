@@ -1,12 +1,12 @@
 extends Node3D
 
-# NODE REFERENCES
+
 @onready var jet_model: Node3D = $"SciFi+jet"
 @onready var camera_pivot: Node3D = $CameraPivot
 @onready var camera: Camera3D = $CameraPivot/Camera3D
 
 
-# FLIGHT SETTINGS
+#flightsetting
 @export var acceleration: float = 6000.0
 @export var braking: float = 4000.0
 @export var normal_max_speed: float = 30000.0
@@ -14,7 +14,7 @@ extends Node3D
 @export var warp_acceleration: float = 300000.0
 
 
-# MOUSE STEERING
+#mousesteering
 @export var mouse_sensitivity: float = 0.002
 @export var jet_turn_response: float = 2.5
 @export var minimum_turn_rate: float = 0.22
@@ -22,7 +22,7 @@ extends Node3D
 @export var maximum_pitch: float = 0.8
 
 
-# CAMERA SETTINGS
+#camerasetting
 @export var normal_fov: float = 75.0
 @export var fast_fov: float = 115.0
 @export var warp_fov: float = 160.0
@@ -30,13 +30,13 @@ extends Node3D
 @export var camera_response: float = 12.0
 
 
-# BARREL ROLL SETTINGS
+#barrelrollsetting
 @export var roll_speed: float = 11.5
 @export var lateral_distance: float = 12.0
 @export var wobble_strength: float = 2.2
 
 
-# FLIGHT VARIABLES
+#flying
 var current_speed: float = 0.0
 var warp_active: bool = false
 
@@ -65,40 +65,40 @@ func _ready():
 
 func _unhandled_input(event):
 
-	# KEYBOARD INPUT
+	#keyboardinput
 	if event is InputEventKey and event.pressed and not event.echo:
 
-		# ESCAPE: LOCK / UNLOCK MOUSE
+		#esc:shiftlock/release_mouse
 		if event.keycode == KEY_ESCAPE:
 			if Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
 				Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 			else:
 				Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 
-		# SPACE: TOGGLE WARP DRIVE
+		#space-warpdrive
 		elif event.keycode == KEY_SPACE:
 			warp_active = not warp_active
 
-		# A: LEFT BARREL ROLL
+		#A-leftbarrelroll
 		elif event.keycode == KEY_A and current_speed > 10.0:
 			if roll_remaining < 0.001:
 				roll_direction = -1.0
 				roll_remaining = TAU
 				roll_progress = 0.0
 
-		# D: RIGHT BARREL ROLL
+		#D-rightbarrelroll
 		elif event.keycode == KEY_D and current_speed > 10.0:
 			if roll_remaining < 0.001:
 				roll_direction = 1.0
 				roll_remaining = TAU
 				roll_progress = 0.0
 
-	# MOUSE INPUT
+	#mouseinpt
 	if event is InputEventMouseMotion and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
 
 		if current_speed < 10.0:
 
-			# IDLE: CAMERA LOOK ONLY
+			#idlecamerappearnce
 			idle_camera_rotation.x -= event.relative.y * mouse_sensitivity
 			idle_camera_rotation.y -= event.relative.x * mouse_sensitivity
 
@@ -106,18 +106,18 @@ func _unhandled_input(event):
 
 		else:
 
-			# MOVING: MOUSE STEERS THE JET
+			#mousesteering-jet
 			steering_input.x += event.relative.x * mouse_sensitivity
 			steering_input.y += event.relative.y * mouse_sensitivity
 
-			# CAMERA ANTICIPATES THE TURN
+			
 			camera_target_offset.x = clamp(event.relative.x * 0.06, -6.0, 6.0)
 			camera_target_offset.y = clamp(-event.relative.y * 0.04, -4.0, 4.0)
 
 
 func _physics_process(delta):
 
-	# SPEED CONTROL
+	#speedcntrol
 	var accelerating = Input.is_key_pressed(KEY_W)
 	var braking_input = Input.is_key_pressed(KEY_S)
 
@@ -130,7 +130,7 @@ func _physics_process(delta):
 	elif accelerating:
 		current_speed = move_toward(current_speed, normal_max_speed, acceleration * delta)
 
-	# MOUSE STEERING
+	#mousestering
 	if current_speed >= 10.0:
 
 		var speed_ratio = clamp(current_speed / warp_max_speed, 0.0, 1.0)
@@ -148,12 +148,12 @@ func _physics_process(delta):
 
 	steering_input = Vector2.ZERO
 
-	# APPLY FLIGHT DIRECTION
+	#applyflightdirection
 	var turn_weight = 1.0 - exp(-jet_turn_response * delta)
 	desired_rotation = desired_rotation.normalized()
 	quaternion = quaternion.slerp(desired_rotation, turn_weight).normalized()
 
-	# BARREL ROLL AND LATERAL MOVEMENT
+	#barrelrollandlateralmovement
 	var previous_lateral_offset = lateral_offset
 
 	if roll_remaining > 0.001:
@@ -163,14 +163,14 @@ func _physics_process(delta):
 		roll_remaining = max(roll_remaining - roll_step, 0.0)
 		roll_progress = min(roll_progress + roll_step, TAU)
 
-		# VISUAL ROLL AROUND THE JET'S FORWARD AXIS
+		#visualrollaroundjets_axis
 		roll_visual = roll_progress * roll_direction
 
-		# LATERAL DISPLACEMENT
+		# lateral displacement
 		var progress_ratio = roll_progress / TAU
 		lateral_offset = lateral_distance * roll_direction * (1.0 - cos(progress_ratio * TAU)) * 0.5
 
-		# COMPLETE THE MANOEUVRE
+		#complete maneuvre
 		if roll_remaining <= 0.001:
 			roll_remaining = 0.0
 			roll_visual = 0.0
@@ -180,37 +180,37 @@ func _physics_process(delta):
 	else:
 		lateral_offset = 0.0
 
-	# WOBBLE RECOVERY
+	#wobble recovery
 	var wobble_acceleration = -wobble_angle * 35.0 - wobble_velocity * 9.0
 	wobble_velocity += wobble_acceleration * delta
 	wobble_angle += wobble_velocity * delta
 
-	# ROTATE ONLY THE JET MODEL
+	#rotate only jet
 	jet_model.rotation.z = roll_visual + wobble_angle
 
-	# FORWARD AND LATERAL MOVEMENT
+	#forward and ltareal movemnt
 	var forward = global_transform.basis.z.normalized()
 	var right = global_transform.basis.x.normalized()
 	var lateral_change = lateral_offset - previous_lateral_offset
 
 	global_position += forward * current_speed * delta + right * lateral_change
 
-	# DYNAMIC CAMERA
+	#dynamic camera
 	var roll_camera_offset = Vector3(lateral_offset * 0.65, 0.0, 0.0)
 	var camera_target = roll_camera_offset + camera_target_offset
 
 	camera_pivot.position = camera_pivot.position.lerp(camera_target, 1.0 - exp(-camera_smoothing * delta))
 
-	# GRADUALLY REMOVE MOUSE ANTICIPATION
+	
 	camera_target_offset = camera_target_offset.lerp(Vector3.ZERO, 1.0 - exp(-3.0 * delta))
 
-	# IDLE CAMERA LOOK / LEVEL CAMERA DURING FLIGHT
+	#idlecamera
 	if current_speed < 10.0:
 		camera_pivot.rotation = camera_pivot.rotation.lerp(Vector3(idle_camera_rotation.x, idle_camera_rotation.y, 0.0), 1.0 - exp(-camera_response * delta))
 	else:
 		camera_pivot.rotation = camera_pivot.rotation.lerp(Vector3.ZERO, 1.0 - exp(-camera_response * delta))
 
-	# DYNAMIC FIELD OF VIEW
+	#dynamicfieldofview
 	var target_fov = normal_fov
 
 	if warp_active:
