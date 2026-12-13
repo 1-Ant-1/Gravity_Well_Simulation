@@ -1,0 +1,50 @@
+[gd_scene format=4 uid="uid://cingwkvroauv7"]
+
+[ext_resource type="Shader" uid="uid://dtpj4pdskh7uo" path="res://gravity_grid.gdshader" id="1_kmvum"]
+[ext_resource type="Script" uid="uid://cfus5iphtwabt" path="res://space_time_grid.gd" id="2_r01ev"]
+[ext_resource type="PackedScene" uid="uid://c5inevv7wgpdr" path="res://JET.tscn" id="3_r01ev"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_qaqkl"]
+render_priority = 0
+shader = ExtResource("1_kmvum")
+shader_parameter/gravity_wells = PackedVector4Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+shader_parameter/well_count = 0
+shader_parameter/grid_color = Color(0.15, 0.65, 1, 0.4)
+shader_parameter/well_color = Color(1, 0.45, 0.1, 0.95)
+shader_parameter/fade_distance = 120.0
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_7pmto"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_qaqkl"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_7pmto"]
+radius = 2.438
+height = 5.09
+
+[node name="SpaceMap" type="Node3D" unique_id=1607826221]
+
+[node name="SpaceTimeGrid" type="MeshInstance3D" parent="." unique_id=98247149]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0012077056, 0)
+material_override = SubResource("ShaderMaterial_qaqkl")
+script = ExtResource("2_r01ev")
+grid_size = 28
+spacing = 8.0
+subdivisions = 16
+
+[node name="RigidBody3D" type="RigidBody3D" parent="." unique_id=1609716279 groups=["gravity_sources", "gravity_sourcess"]]
+mass = 5000.0
+physics_material_override = SubResource("PhysicsMaterial_7pmto")
+gravity_scale = 0.0
+center_of_mass_mode = 1
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RigidBody3D" unique_id=1628818053]
+transform = Transform3D(0.99785525, -0.052720163, -0.03880285, 0.05199028, 0.9984555, -0.01958426, 0.039775483, 0.017524816, 0.99905485, 0, 0, 0)
+shape = SubResource("SphereShape3D_qaqkl")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="RigidBody3D" unique_id=138224309]
+mesh = SubResource("SphereMesh_7pmto")
+
+[node name="JET" parent="." unique_id=2143979387 instance=ExtResource("3_r01ev")]
+mass = 200.0
+acceleration = 500.0
+braking = 20000.0

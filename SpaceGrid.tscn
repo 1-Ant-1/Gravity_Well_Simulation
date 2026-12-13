@@ -1,0 +1,984 @@
+[gd_scene format=3 uid="uid://ctx06ty0vuuw"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0jg6w"]
+albedo_color = Color(0.25655454, 0.70664066, 0.67310995, 1)
+emission_enabled = true
+emission = Color(0.25490198, 0.7058824, 0.6745098, 1)
+emission_energy_multiplier = 5.11
+
+[sub_resource type="BoxMesh" id="BoxMesh_f13rj"]
+material = SubResource("StandardMaterial3D_0jg6w")
+size = Vector3(16, 0.01, 0.01)
+
+[node name="SpaceGrid" type="Node3D" unique_id=616941873]
+
+[node name="GridMesh" type="MeshInstance3D" parent="." unique_id=1291961935]
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh3" type="MeshInstance3D" parent="." unique_id=1716284670]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh4" type="MeshInstance3D" parent="." unique_id=1271271760]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh5" type="MeshInstance3D" parent="." unique_id=273811415]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh6" type="MeshInstance3D" parent="." unique_id=475096887]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 8, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh7" type="MeshInstance3D" parent="." unique_id=794195350]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh8" type="MeshInstance3D" parent="." unique_id=15629802]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -4, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh9" type="MeshInstance3D" parent="." unique_id=496620721]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -6, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh10" type="MeshInstance3D" parent="." unique_id=98851938]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -8, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh11" type="MeshInstance3D" parent="." unique_id=905550198]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh12" type="MeshInstance3D" parent="." unique_id=1486976909]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 2)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh13" type="MeshInstance3D" parent="." unique_id=1361266048]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 2)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh14" type="MeshInstance3D" parent="." unique_id=805517215]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6, 2)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh15" type="MeshInstance3D" parent="." unique_id=766441185]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 8, 2)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh16" type="MeshInstance3D" parent="." unique_id=698016649]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2, 2)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh17" type="MeshInstance3D" parent="." unique_id=470223727]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -4, 2)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh18" type="MeshInstance3D" parent="." unique_id=673546572]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -6, 2)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh19" type="MeshInstance3D" parent="." unique_id=2003653166]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -8, 2)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh20" type="MeshInstance3D" parent="." unique_id=1486736924]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 4)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh21" type="MeshInstance3D" parent="." unique_id=1219469029]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 4)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh22" type="MeshInstance3D" parent="." unique_id=57390916]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 4)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh23" type="MeshInstance3D" parent="." unique_id=1675149963]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6, 4)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh24" type="MeshInstance3D" parent="." unique_id=1534388663]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 8, 4)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh25" type="MeshInstance3D" parent="." unique_id=782395997]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2, 4)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh26" type="MeshInstance3D" parent="." unique_id=598356358]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -4, 4)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh27" type="MeshInstance3D" parent="." unique_id=1902244697]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -6, 4)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh28" type="MeshInstance3D" parent="." unique_id=2089917512]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -8, 4)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh29" type="MeshInstance3D" parent="." unique_id=26001834]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 6)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh30" type="MeshInstance3D" parent="." unique_id=2057171725]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 6)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh31" type="MeshInstance3D" parent="." unique_id=1449674534]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 6)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh32" type="MeshInstance3D" parent="." unique_id=971910884]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6, 6)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh33" type="MeshInstance3D" parent="." unique_id=1850363134]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 8, 6)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh34" type="MeshInstance3D" parent="." unique_id=324384248]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2, 6)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh35" type="MeshInstance3D" parent="." unique_id=908133258]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -4, 6)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh36" type="MeshInstance3D" parent="." unique_id=1773577225]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -6, 6)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh37" type="MeshInstance3D" parent="." unique_id=269021264]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -8, 6)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh38" type="MeshInstance3D" parent="." unique_id=1372904505]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 8)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh39" type="MeshInstance3D" parent="." unique_id=1040455350]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 8)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh40" type="MeshInstance3D" parent="." unique_id=793531025]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 8)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh41" type="MeshInstance3D" parent="." unique_id=111834330]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6, 8)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh42" type="MeshInstance3D" parent="." unique_id=1240890600]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 8, 8)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh43" type="MeshInstance3D" parent="." unique_id=1117181418]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2, 8)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh44" type="MeshInstance3D" parent="." unique_id=1814677465]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -4, 8)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh45" type="MeshInstance3D" parent="." unique_id=1695861998]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -6, 8)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh46" type="MeshInstance3D" parent="." unique_id=612144942]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -8, 8)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh47" type="MeshInstance3D" parent="." unique_id=240144814]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh48" type="MeshInstance3D" parent="." unique_id=1311695308]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, -2)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh49" type="MeshInstance3D" parent="." unique_id=2016945770]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, -2)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh50" type="MeshInstance3D" parent="." unique_id=681176901]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6, -2)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh51" type="MeshInstance3D" parent="." unique_id=659847031]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 8, -2)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh52" type="MeshInstance3D" parent="." unique_id=300709703]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2, -2)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh53" type="MeshInstance3D" parent="." unique_id=600095552]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -4, -2)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh54" type="MeshInstance3D" parent="." unique_id=344819478]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -6, -2)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh55" type="MeshInstance3D" parent="." unique_id=1665893224]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -8, -2)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh56" type="MeshInstance3D" parent="." unique_id=899585075]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh57" type="MeshInstance3D" parent="." unique_id=1903826900]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, -4)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh58" type="MeshInstance3D" parent="." unique_id=703199551]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, -4)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh59" type="MeshInstance3D" parent="." unique_id=1554622415]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6, -4)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh60" type="MeshInstance3D" parent="." unique_id=421051577]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 8, -4)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh61" type="MeshInstance3D" parent="." unique_id=252268157]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2, -4)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh62" type="MeshInstance3D" parent="." unique_id=429580701]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -4, -4)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh63" type="MeshInstance3D" parent="." unique_id=1841834335]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -6, -4)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh64" type="MeshInstance3D" parent="." unique_id=1582378033]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -8, -4)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh65" type="MeshInstance3D" parent="." unique_id=1007528116]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -6)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh66" type="MeshInstance3D" parent="." unique_id=1778295237]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, -6)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh67" type="MeshInstance3D" parent="." unique_id=1977088776]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, -6)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh68" type="MeshInstance3D" parent="." unique_id=605578923]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6, -6)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh69" type="MeshInstance3D" parent="." unique_id=845019179]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 8, -6)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh70" type="MeshInstance3D" parent="." unique_id=2082330736]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2, -6)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh71" type="MeshInstance3D" parent="." unique_id=1736324702]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -4, -6)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh72" type="MeshInstance3D" parent="." unique_id=1316281273]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -6, -6)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh73" type="MeshInstance3D" parent="." unique_id=2021875887]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -8, -6)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh74" type="MeshInstance3D" parent="." unique_id=442626339]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -8)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh75" type="MeshInstance3D" parent="." unique_id=1318962275]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, -8)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh76" type="MeshInstance3D" parent="." unique_id=881483787]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, -8)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh77" type="MeshInstance3D" parent="." unique_id=1547673417]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6, -8)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh78" type="MeshInstance3D" parent="." unique_id=773324896]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 8, -8)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh79" type="MeshInstance3D" parent="." unique_id=1329593286]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2, -8)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh80" type="MeshInstance3D" parent="." unique_id=1443404068]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -4, -8)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh81" type="MeshInstance3D" parent="." unique_id=770051406]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -6, -8)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh82" type="MeshInstance3D" parent="." unique_id=1448937542]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -8, -8)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh2" type="MeshInstance3D" parent="." unique_id=1847967511]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, 0, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh84" type="MeshInstance3D" parent="." unique_id=477897570]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, 0, 2)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh85" type="MeshInstance3D" parent="." unique_id=1991291908]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, 0, 4)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh86" type="MeshInstance3D" parent="." unique_id=1523242052]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, 0, 6)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh87" type="MeshInstance3D" parent="." unique_id=875831235]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, 0, 8)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh88" type="MeshInstance3D" parent="." unique_id=566282333]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, 0, -2)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh89" type="MeshInstance3D" parent="." unique_id=1006451414]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, 0, -4)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh90" type="MeshInstance3D" parent="." unique_id=1580745036]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, 0, -6)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh91" type="MeshInstance3D" parent="." unique_id=1703109137]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, 0, -8)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh92" type="MeshInstance3D" parent="." unique_id=2048458658]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 2, 0, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh93" type="MeshInstance3D" parent="." unique_id=2119533959]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 2, 0, 2)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh94" type="MeshInstance3D" parent="." unique_id=302001910]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 2, 0, 4)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh95" type="MeshInstance3D" parent="." unique_id=755603821]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 2, 0, 6)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh96" type="MeshInstance3D" parent="." unique_id=1295339681]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 2, 0, 8)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh97" type="MeshInstance3D" parent="." unique_id=1961586777]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 2, 0, -2)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh98" type="MeshInstance3D" parent="." unique_id=943821819]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 2, 0, -4)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh99" type="MeshInstance3D" parent="." unique_id=570389631]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 2, 0, -6)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh100" type="MeshInstance3D" parent="." unique_id=1389997728]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 2, 0, -8)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh101" type="MeshInstance3D" parent="." unique_id=1392358590]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 4, 0, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh102" type="MeshInstance3D" parent="." unique_id=944615302]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 4, 0, 2)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh103" type="MeshInstance3D" parent="." unique_id=793465306]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 4, 0, 4)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh104" type="MeshInstance3D" parent="." unique_id=910859637]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 4, 0, 6)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh105" type="MeshInstance3D" parent="." unique_id=1676682352]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 4, 0, 8)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh106" type="MeshInstance3D" parent="." unique_id=1000271801]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 4, 0, -2)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh107" type="MeshInstance3D" parent="." unique_id=1101246996]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 4, 0, -4)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh108" type="MeshInstance3D" parent="." unique_id=2143668949]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 4, 0, -6)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh109" type="MeshInstance3D" parent="." unique_id=1916797744]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 4, 0, -8)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh110" type="MeshInstance3D" parent="." unique_id=738259797]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 6, 0, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh111" type="MeshInstance3D" parent="." unique_id=621193254]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 6, 0, 2)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh112" type="MeshInstance3D" parent="." unique_id=1103835009]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 6, 0, 4)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh113" type="MeshInstance3D" parent="." unique_id=507984227]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 6, 0, 6)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh114" type="MeshInstance3D" parent="." unique_id=1756019729]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 6, 0, 8)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh115" type="MeshInstance3D" parent="." unique_id=204520244]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 6, 0, -2)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh116" type="MeshInstance3D" parent="." unique_id=553730306]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 6, 0, -4)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh117" type="MeshInstance3D" parent="." unique_id=750768129]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 6, 0, -6)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh118" type="MeshInstance3D" parent="." unique_id=1417754463]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 6, 0, -8)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh119" type="MeshInstance3D" parent="." unique_id=1867799360]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 8, 0, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh120" type="MeshInstance3D" parent="." unique_id=708009685]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 8, 0, 2)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh121" type="MeshInstance3D" parent="." unique_id=1874918219]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 8, 0, 4)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh122" type="MeshInstance3D" parent="." unique_id=1175884407]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 8, 0, 6)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh123" type="MeshInstance3D" parent="." unique_id=1799103753]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 8, 0, 8)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh124" type="MeshInstance3D" parent="." unique_id=1736077129]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 8, 0, -2)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh125" type="MeshInstance3D" parent="." unique_id=1017793786]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 8, 0, -4)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh126" type="MeshInstance3D" parent="." unique_id=332936682]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 8, 0, -6)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh127" type="MeshInstance3D" parent="." unique_id=793956592]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 8, 0, -8)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh128" type="MeshInstance3D" parent="." unique_id=68572382]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -2, 0, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh129" type="MeshInstance3D" parent="." unique_id=514995650]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -2, 0, 2)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh130" type="MeshInstance3D" parent="." unique_id=1270359705]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -2, 0, 4)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh131" type="MeshInstance3D" parent="." unique_id=114670056]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -2, 0, 6)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh132" type="MeshInstance3D" parent="." unique_id=163042278]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -2, 0, 8)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh133" type="MeshInstance3D" parent="." unique_id=277612002]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -2, 0, -2)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh134" type="MeshInstance3D" parent="." unique_id=2115930829]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -2, 0, -4)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh135" type="MeshInstance3D" parent="." unique_id=1302039825]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -2, 0, -6)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh136" type="MeshInstance3D" parent="." unique_id=1602908997]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -2, 0, -8)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh137" type="MeshInstance3D" parent="." unique_id=420050431]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -4, 0, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh138" type="MeshInstance3D" parent="." unique_id=651693478]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -4, 0, 2)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh139" type="MeshInstance3D" parent="." unique_id=1784510907]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -4, 0, 4)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh140" type="MeshInstance3D" parent="." unique_id=1155554921]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -4, 0, 6)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh141" type="MeshInstance3D" parent="." unique_id=1835924744]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -4, 0, 8)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh142" type="MeshInstance3D" parent="." unique_id=87815426]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -4, 0, -2)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh143" type="MeshInstance3D" parent="." unique_id=89818754]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -4, 0, -4)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh144" type="MeshInstance3D" parent="." unique_id=1186165437]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -4, 0, -6)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh145" type="MeshInstance3D" parent="." unique_id=379531135]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -4, 0, -8)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh146" type="MeshInstance3D" parent="." unique_id=1960392015]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -6, 0, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh147" type="MeshInstance3D" parent="." unique_id=835557602]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -6, 0, 2)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh148" type="MeshInstance3D" parent="." unique_id=1552124398]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -6, 0, 4)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh149" type="MeshInstance3D" parent="." unique_id=1220062900]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -6, 0, 6)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh150" type="MeshInstance3D" parent="." unique_id=388491488]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -6, 0, 8)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh151" type="MeshInstance3D" parent="." unique_id=582160150]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -6, 0, -2)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh152" type="MeshInstance3D" parent="." unique_id=1851429333]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -6, 0, -4)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh153" type="MeshInstance3D" parent="." unique_id=2068509280]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -6, 0, -6)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh154" type="MeshInstance3D" parent="." unique_id=902752404]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -6, 0, -8)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh155" type="MeshInstance3D" parent="." unique_id=1625864382]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -8, 0, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh156" type="MeshInstance3D" parent="." unique_id=582263959]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -8, 0, 2)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh157" type="MeshInstance3D" parent="." unique_id=33253637]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -8, 0, 4)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh158" type="MeshInstance3D" parent="." unique_id=975571114]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -8, 0, 6)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh159" type="MeshInstance3D" parent="." unique_id=1697044335]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -8, 0, 8)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh160" type="MeshInstance3D" parent="." unique_id=1729685520]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -8, 0, -2)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh161" type="MeshInstance3D" parent="." unique_id=1259638891]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -8, 0, -4)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh162" type="MeshInstance3D" parent="." unique_id=2075820075]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -8, 0, -6)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh163" type="MeshInstance3D" parent="." unique_id=1740447487]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -8, 0, -8)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh83" type="MeshInstance3D" parent="." unique_id=1661108822]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 0, 0, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh164" type="MeshInstance3D" parent="." unique_id=443523469]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 2, 0, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh165" type="MeshInstance3D" parent="." unique_id=870485935]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 4, 0, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh166" type="MeshInstance3D" parent="." unique_id=65466860]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 6, 0, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh167" type="MeshInstance3D" parent="." unique_id=289105995]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 8, 0, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh168" type="MeshInstance3D" parent="." unique_id=88749621]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, -2, 0, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh169" type="MeshInstance3D" parent="." unique_id=1578876506]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, -4, 0, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh170" type="MeshInstance3D" parent="." unique_id=690973070]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, -6, 0, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh171" type="MeshInstance3D" parent="." unique_id=1583393324]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, -8, 0, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh172" type="MeshInstance3D" parent="." unique_id=1175390121]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 0, 2, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh173" type="MeshInstance3D" parent="." unique_id=1154440348]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 2, 2, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh174" type="MeshInstance3D" parent="." unique_id=1425877866]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 4, 2, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh175" type="MeshInstance3D" parent="." unique_id=948499879]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 6, 2, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh176" type="MeshInstance3D" parent="." unique_id=282698532]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 8, 2, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh177" type="MeshInstance3D" parent="." unique_id=2060460647]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, -2, 2, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh178" type="MeshInstance3D" parent="." unique_id=625530644]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, -4, 2, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh179" type="MeshInstance3D" parent="." unique_id=328053955]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, -6, 2, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh180" type="MeshInstance3D" parent="." unique_id=1985992005]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, -8, 2, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh181" type="MeshInstance3D" parent="." unique_id=1315121354]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 0, 4, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh182" type="MeshInstance3D" parent="." unique_id=1271276741]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 2, 4, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh183" type="MeshInstance3D" parent="." unique_id=702485752]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 4, 4, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh184" type="MeshInstance3D" parent="." unique_id=734318985]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 6, 4, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh185" type="MeshInstance3D" parent="." unique_id=580292950]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 8, 4, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh186" type="MeshInstance3D" parent="." unique_id=1529241882]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, -2, 4, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh187" type="MeshInstance3D" parent="." unique_id=2105970786]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, -4, 4, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh188" type="MeshInstance3D" parent="." unique_id=677762478]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, -6, 4, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh189" type="MeshInstance3D" parent="." unique_id=1527492556]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, -8, 4, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh190" type="MeshInstance3D" parent="." unique_id=1529785649]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 0, 6, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh191" type="MeshInstance3D" parent="." unique_id=605344965]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 2, 6, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh192" type="MeshInstance3D" parent="." unique_id=1464080759]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 4, 6, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh193" type="MeshInstance3D" parent="." unique_id=1412065475]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 6, 6, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh194" type="MeshInstance3D" parent="." unique_id=1019389340]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 8, 6, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh195" type="MeshInstance3D" parent="." unique_id=2115562442]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, -2, 6, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh196" type="MeshInstance3D" parent="." unique_id=2112213929]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, -4, 6, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh197" type="MeshInstance3D" parent="." unique_id=551721767]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, -6, 6, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh198" type="MeshInstance3D" parent="." unique_id=1082531581]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, -8, 6, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh199" type="MeshInstance3D" parent="." unique_id=1602737643]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 0, 8, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh200" type="MeshInstance3D" parent="." unique_id=557912867]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 2, 8, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh201" type="MeshInstance3D" parent="." unique_id=472952449]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 4, 8, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh202" type="MeshInstance3D" parent="." unique_id=1122319109]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 6, 8, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh203" type="MeshInstance3D" parent="." unique_id=268733661]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 8, 8, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh204" type="MeshInstance3D" parent="." unique_id=1830464526]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, -2, 8, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh205" type="MeshInstance3D" parent="." unique_id=531330121]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, -4, 8, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh206" type="MeshInstance3D" parent="." unique_id=1989974478]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, -6, 8, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh207" type="MeshInstance3D" parent="." unique_id=571658201]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, -8, 8, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh208" type="MeshInstance3D" parent="." unique_id=104972762]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 0, -2, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh209" type="MeshInstance3D" parent="." unique_id=214353301]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 2, -2, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh210" type="MeshInstance3D" parent="." unique_id=292183228]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 4, -2, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh211" type="MeshInstance3D" parent="." unique_id=1678660863]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 6, -2, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh212" type="MeshInstance3D" parent="." unique_id=361010321]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 8, -2, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh213" type="MeshInstance3D" parent="." unique_id=1698146049]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, -2, -2, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh214" type="MeshInstance3D" parent="." unique_id=1262724065]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, -4, -2, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh215" type="MeshInstance3D" parent="." unique_id=994087150]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, -6, -2, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh216" type="MeshInstance3D" parent="." unique_id=1627100777]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, -8, -2, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh217" type="MeshInstance3D" parent="." unique_id=528054482]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 0, -4, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh218" type="MeshInstance3D" parent="." unique_id=720766388]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 2, -4, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh219" type="MeshInstance3D" parent="." unique_id=954505591]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 4, -4, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh220" type="MeshInstance3D" parent="." unique_id=980077596]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 6, -4, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh221" type="MeshInstance3D" parent="." unique_id=585137081]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 8, -4, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh222" type="MeshInstance3D" parent="." unique_id=1887955260]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, -2, -4, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh223" type="MeshInstance3D" parent="." unique_id=114962782]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, -4, -4, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh224" type="MeshInstance3D" parent="." unique_id=142699430]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, -6, -4, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh225" type="MeshInstance3D" parent="." unique_id=567795228]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, -8, -4, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh226" type="MeshInstance3D" parent="." unique_id=2037824467]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 0, -6, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh227" type="MeshInstance3D" parent="." unique_id=109406558]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 2, -6, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh228" type="MeshInstance3D" parent="." unique_id=1697533663]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 4, -6, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh229" type="MeshInstance3D" parent="." unique_id=153720337]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 6, -6, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh230" type="MeshInstance3D" parent="." unique_id=1839575822]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 8, -6, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh231" type="MeshInstance3D" parent="." unique_id=1852193055]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, -2, -6, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh232" type="MeshInstance3D" parent="." unique_id=690809384]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, -4, -6, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh233" type="MeshInstance3D" parent="." unique_id=588596198]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, -6, -6, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh234" type="MeshInstance3D" parent="." unique_id=1172459555]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, -8, -6, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh235" type="MeshInstance3D" parent="." unique_id=115043999]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 0, -8, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh236" type="MeshInstance3D" parent="." unique_id=353638701]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 2, -8, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh237" type="MeshInstance3D" parent="." unique_id=325674272]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 4, -8, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh238" type="MeshInstance3D" parent="." unique_id=603109243]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 6, -8, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh239" type="MeshInstance3D" parent="." unique_id=599403614]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, 8, -8, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh240" type="MeshInstance3D" parent="." unique_id=1204067416]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, -2, -8, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh241" type="MeshInstance3D" parent="." unique_id=1279294414]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, -4, -8, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh242" type="MeshInstance3D" parent="." unique_id=1684601706]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, -6, -8, 0)
+mesh = SubResource("BoxMesh_f13rj")
+
+[node name="GridMesh243" type="MeshInstance3D" parent="." unique_id=764000712]
+transform = Transform3D(-4.371139e-08, -1, 0, -5.920583e-07, 2.587969e-14, 1, -1, 4.371139e-08, -5.920583e-07, -8, -8, 0)
+mesh = SubResource("BoxMesh_f13rj")
